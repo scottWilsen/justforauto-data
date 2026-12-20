@@ -4,7 +4,18 @@ Source of record: <https://justforauto.com/methodology/>
 
 ## What is counted
 
-A company record counts when it is **published**, has a **verified website**, a **record-depth score ≥ 40**, and either an **English description** or a **depth ≥ 70**.
+A company record counts when it is **published**, carries a **country code**, has a **record-depth score ≥ 40**, and has either an **English description** or a **depth ≥ 70**.
+
+The record-depth score includes the website field as one component (30 points), but a website is not a separate requirement for counting.
+
+## Versions
+
+| Version | Snapshot | Coverage | Zenodo DOI |
+|---|---|---|---|
+| 2.0 | 2026-12-19 | 33 categories × 136 countries, 1,047 rows, 98,801 counted records | [10.5281/zenodo.25416656](https://doi.org/10.5281/zenodo.25416656) |
+| 1.0 | 2026-11-20 | 29 categories × 115 countries, 319 rows | [10.5281/zenodo.24381984](https://doi.org/10.5281/zenodo.24381984) |
+
+Concept DOI (all versions): [10.5281/zenodo.24381983](https://doi.org/10.5281/zenodo.24381983).
 
 ## Record depth (0–100)
 
